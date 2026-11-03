@@ -28,3 +28,17 @@ mvn clean test
 ```
 
 Le TP original utilise `javax.persistence`; ce projet utilise `jakarta.persistence` pour Spring Boot 3.
+
+## Résultat vérifié
+
+Commande exécutée le 3 novembre 2026 :
+
+```powershell
+mvn -B test
+```
+
+1 test d’intégration de l’API Spring Data REST réussi avec H2 (0 échec).
+
+![Résultat de la vérification dans le terminal](docs/verification-terminal.png)
+
+L’image est une transcription visuelle de la sortie réelle de vérification ; la capture native de la fenêtre du terminal n’était pas disponible dans cet environnement.
